@@ -12,11 +12,7 @@
 | [race-registration-form](https://github.com/hehehenglin/race-registration-form) | 路跑活動報名表單，HTML 表單元素 + CSS 排版 |
 | [menu-table](https://github.com/hehehenglin/menu-table) | 小吃店菜單表格，HTML table、colspan、rowspan |
 
-## 正在做的事
 
-- 📚 培訓班課程與切版練習
-- 🤝 與同學合作 TRPG 網站專案（團體專案，負責部分功能開發）
-- 🚀 持續學習 JavaScript，往框架與前後端串接前進
 
 ## 聯絡我
 
